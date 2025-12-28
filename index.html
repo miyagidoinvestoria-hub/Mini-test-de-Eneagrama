@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Test Eneagrama 18 preguntas</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; margin: 20px; }
+    h1, h2 { text-align: center; }
+    fieldset { margin-bottom: 18px; }
+    legend { font-weight: bold; }
+    .scale-labels { font-size: 0.9em; margin-bottom: 6px; }
+    .question { margin-bottom: 8px; }
+    .resultados { margin-top: 24px; padding: 12px; border: 1px solid #ccc; }
+    .eneatipo { margin-bottom: 4px; }
+    .principal { font-weight: bold; margin-top: 10px; }
+    .interpretacion { margin-top: 10px; }
+    .botones { margin-top: 12px; }
+  </style>
+</head>
+<body>
+
+<h1>Test de Eneagrama (18 preguntas)</h1>
+<p>
+  Responde pensando en cómo has sido la mayor parte de tu vida.
+  Escala: 1 = Casi nunca, 2 = Rara vez, 3 = A veces, 4 = A menudo, 5 = Casi siempre.
+</p>
+
+<form id="eneagramaForm">
+  <div class="scale-labels">
+    <strong>Escala:</strong> 1 = Casi nunca · 2 = Rara vez · 3 = A veces · 4 = A menudo · 5 = Casi siempre
+  </div>
+
+  <!-- Tipo 1 -->
+  <fieldset>
+    <legend>Ítems tipo 1</legend>
+
+    <div class="question">
+      <label>1. Suelo exigirme mucho y busco hacer las cosas “como se deben hacer”.</label><br />
+      <input type="radio" name="q1" value="1" required> 1
+      <input type="radio" name="q1" value="2"> 2
+      <input type="radio" name="q1" value="3"> 3
+      <input type="radio" name="q1" value="4"> 4
+      <input type="radio" name="q1" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>2. Me cuesta relajarme si siento que algo está desordenado o mal hecho.</label><br />
+      <input type="radio" name="q2" value="1" required> 1
+      <input type="radio" name="q2" value="2"> 2
+      <input type="radio" name="q2" value="3"> 3
+      <input type="radio" name="q2" value="4"> 4
+      <input type="radio" name="q2" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 2 -->
+  <fieldset>
+    <legend>Ítems tipo 2</legend>
+
+    <div class="question">
+      <label>3. Tiendo a cuidar a los demás y a ofrecer ayuda incluso sin que me la pidan.</label><br />
+      <input type="radio" name="q3" value="1" required> 1
+      <input type="radio" name="q3" value="2"> 2
+      <input type="radio" name="q3" value="3"> 3
+      <input type="radio" name="q3" value="4"> 4
+      <input type="radio" name="q3" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>4. A veces hago cosas por los demás esperando (aunque no lo diga) reconocimiento o afecto.</label><br />
+      <input type="radio" name="q4" value="1" required> 1
+      <input type="radio" name="q4" value="2"> 2
+      <input type="radio" name="q4" value="3"> 3
+      <input type="radio" name="q4" value="4"> 4
+      <input type="radio" name="q4" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 3 -->
+  <fieldset>
+    <legend>Ítems tipo 3</legend>
+
+    <div class="question">
+      <label>5. Me motiva destacar, lograr objetivos y ser visto como una persona competente.</label><br />
+      <input type="radio" name="q5" value="1" required> 1
+      <input type="radio" name="q5" value="2"> 2
+      <input type="radio" name="q5" value="3"> 3
+      <input type="radio" name="q5" value="4"> 4
+      <input type="radio" name="q5" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>6. Suelo adaptar mi imagen o mi forma de presentarme para causar buena impresión.</label><br />
+      <input type="radio" name="q6" value="1" required> 1
+      <input type="radio" name="q6" value="2"> 2
+      <input type="radio" name="q6" value="3"> 3
+      <input type="radio" name="q6" value="4"> 4
+      <input type="radio" name="q6" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 4 -->
+  <fieldset>
+    <legend>Ítems tipo 4</legend>
+
+    <div class="question">
+      <label>7. Vivo con intensidad mis emociones y necesito sentirme auténtico/a y diferente.</label><br />
+      <input type="radio" name="q7" value="1" required> 1
+      <input type="radio" name="q7" value="2"> 2
+      <input type="radio" name="q7" value="3"> 3
+      <input type="radio" name="q7" value="4"> 4
+      <input type="radio" name="q7" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>8. A veces me pierdo en la melancolía, comparándome con los demás o sintiendo que me falta algo.</label><br />
+      <input type="radio" name="q8" value="1" required> 1
+      <input type="radio" name="q8" value="2"> 2
+      <input type="radio" name="q8" value="3"> 3
+      <input type="radio" name="q8" value="4"> 4
+      <input type="radio" name="q8" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 5 -->
+  <fieldset>
+    <legend>Ítems tipo 5</legend>
+
+    <div class="question">
+      <label>9. Me gusta observar, entender a fondo las cosas y reservar mi energía y mi intimidad.</label><br />
+      <input type="radio" name="q9" value="1" required> 1
+      <input type="radio" name="q9" value="2"> 2
+      <input type="radio" name="q9" value="3"> 3
+      <input type="radio" name="q9" value="4"> 4
+      <input type="radio" name="q9" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>10. Prefiero analizar en profundidad antes de actuar y necesito mucho espacio personal.</label><br />
+      <input type="radio" name="q10" value="1" required> 1
+      <input type="radio" name="q10" value="2"> 2
+      <input type="radio" name="q10" value="3"> 3
+      <input type="radio" name="q10" value="4"> 4
+      <input type="radio" name="q10" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 6 -->
+  <fieldset>
+    <legend>Ítems tipo 6</legend>
+
+    <div class="question">
+      <label>11. Pienso mucho en los posibles riesgos y necesito sentirme seguro/a y preparado/a.</label><br />
+      <input type="radio" name="q11" value="1" required> 1
+      <input type="radio" name="q11" value="2"> 2
+      <input type="radio" name="q11" value="3"> 3
+      <input type="radio" name="q11" value="4"> 4
+      <input type="radio" name="q11" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>12. Suelo buscar apoyo o referencias externas antes de tomar decisiones importantes.</label><br />
+      <input type="radio" name="q12" value="1" required> 1
+      <input type="radio" name="q12" value="2"> 2
+      <input type="radio" name="q12" value="3"> 3
+      <input type="radio" name="q12" value="4"> 4
+      <input type="radio" name="q12" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 7 -->
+  <fieldset>
+    <legend>Ítems tipo 7</legend>
+
+    <div class="question">
+      <label>13. Me gusta tener muchas ideas, planes y experiencias nuevas; me aburro con facilidad.</label><br />
+      <input type="radio" name="q13" value="1" required> 1
+      <input type="radio" name="q13" value="2"> 2
+      <input type="radio" name="q13" value="3"> 3
+      <input type="radio" name="q13" value="4"> 4
+      <input type="radio" name="q13" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>14. A veces evito sentir emociones desagradables manteniéndome ocupado/a o distraído/a.</label><br />
+      <input type="radio" name="q14" value="1" required> 1
+      <input type="radio" name="q14" value="2"> 2
+      <input type="radio" name="q14" value="3"> 3
+      <input type="radio" name="q14" value="4"> 4
+      <input type="radio" name="q14" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 8 -->
+  <fieldset>
+    <legend>Ítems tipo 8</legend>
+
+    <div class="question">
+      <label>15. Me sale de forma natural tomar el mando, ser directo/a y defender lo que considero justo.</label><br />
+      <input type="radio" name="q15" value="1" required> 1
+      <input type="radio" name="q15" value="2"> 2
+      <input type="radio" name="q15" value="3"> 3
+      <input type="radio" name="q15" value="4"> 4
+      <input type="radio" name="q15" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>16. No me gusta sentirme vulnerable y suelo mostrarme fuerte aunque por dentro esté mal.</label><br />
+      <input type="radio" name="q16" value="1" required> 1
+      <input type="radio" name="q16" value="2"> 2
+      <input type="radio" name="q16" value="3"> 3
+      <input type="radio" name="q16" value="4"> 4
+      <input type="radio" name="q16" value="5"> 5
+    </div>
+  </fieldset>
+
+  <!-- Tipo 9 -->
+  <fieldset>
+    <legend>Ítems tipo 9</legend>
+
+    <div class="question">
+      <label>17. Valoro mucho la paz, la armonía y evitar conflictos, incluso a costa de mis propias necesidades.</label><br />
+      <input type="radio" name="q17" value="1" required> 1
+      <input type="radio" name="q17" value="2"> 2
+      <input type="radio" name="q17" value="3"> 3
+      <input type="radio" name="q17" value="4"> 4
+      <input type="radio" name="q17" value="5"> 5
+    </div>
+
+    <div class="question">
+      <label>18. Me cuesta priorizarme y a veces postergo decisiones para no generar tensión.</label><br />
+      <input type="radio" name="q18" value="1" required> 1
+      <input type="radio" name="q18" value="2"> 2
+      <input type="radio" name="q18" value="3"> 3
+      <input type="radio" name="q18" value="4"> 4
+      <input type="radio" name="q18" value="5"> 5
+    </div>
+  </fieldset>
+
+  <div class="botones">
+    <button type="button" id="btnCalcular">Calcular resultados</button>
+    <button type="reset" id="btnReset">Borrar respuestas</button>
+  </div>
+</form>
+
+<div class="resultados" id="resultados" style="display:none;">
+  <h2>Resultados orientativos</h2>
+  <div class="eneatipo" id="tipo1"></div>
+  <div class="eneatipo" id="tipo2"></div>
+  <div class="eneatipo" id="tipo3"></div>
+  <div class="eneatipo" id="tipo4"></div>
+  <div class="eneatipo" id="tipo5"></div>
+  <div class="eneatipo" id="tipo6"></div>
+  <div class="eneatipo" id="tipo7"></div>
+  <div class="eneatipo" id="tipo8"></div>
+  <div class="eneatipo" id="tipo9"></div>
+
+  <p class="principal" id="tipoPrincipal"></p>
+  <p class="interpretacion" id="interpretacion"></p>
+  <p>
+    Recuerda que este test es breve y no sustituye una evaluación profesional ni un test validado más largo. [web:42]
+  </p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

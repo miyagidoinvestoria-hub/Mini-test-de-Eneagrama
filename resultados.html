@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resultado Eneagrama</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; margin: 20px; }
+    h1 { text-align: center; }
+    .tipo { font-weight: bold; margin-top: 10px; }
+    .bloque { margin-top: 15px; }
+    .tag { font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<h1>Tu resultado de Eneagrama</h1>
+
+<div id="contenido"></div>
+
+<p style="margin-top:20px;">
+  <a href="index.html">Volver al test</a>
+</p>
+
+<script>
+// Lee el parámetro "tipo" de la URL
+const params = new URLSearchParams(window.location.search); // [web:117][web:125]
+const tipo = parseInt(params.get("tipo"), 10);
+
+// Contenidos por eneatipo
+const textos = {
+  1: {
+    titulo: "Eneatipo 1 – Perfeccionista / Reformador",
+    resumen: "Tiende a querer mejorar las cosas, hacerlo 'como se debe' y mantener altos estándares internos.",
+    fortaleza: "Capacidad de mejora continua, responsabilidad, sentido ético.",
+    reto: "Evitar la autoexigencia excesiva y la crítica constante (hacia ti y hacia otros)."
+  },
+  2: {
+    titulo: "Eneatipo 2 – Ayudador",
+    resumen: "Orientado a las personas, al apoyo emocional y a sentirse querido y necesitado.",
+    fortaleza: "Calidez, empatía, facilidad para cuidar y conectar.",
+    reto: "No olvidar tus propias necesidades ni condicionar el cariño a lo que haces por los demás."
+  },
+  3: {
+    titulo: "Eneatipo 3 – Triunfador",
+    resumen: "Muy centrado en metas, resultados y en proyectar una imagen competente.",
+    fortaleza: "Eficacia, foco en objetivos, capacidad de motivar y liderar por resultados.",
+    reto: "Conectar con lo que sientes de verdad, más allá de la imagen y el rendimiento."
+  },
+  4: {
+    titulo: "Eneatipo 4 – Individualista",
+    resumen: "Busca autenticidad, profundidad emocional y sentirse único o diferente.",
+    fortaleza: "Sensibilidad, creatividad, capacidad de comprender la experiencia emocional.",
+    reto: "No quedarse atrapado en la carencia o la comparación con los demás."
+  },
+  5: {
+    titulo: "Eneatipo 5 – Investigador",
+    resumen: "Necesita comprender, observar y conservar energía y espacio propio.",
+    fortaleza: "Capacidad analítica, profundidad intelectual, autonomía.",
+    reto: "Pasar de la observación a la acción y permitir más cercanía emocional."
+  },
+  6: {
+    titulo: "Eneatipo 6 – Leal",
+    resumen: "Foco en la seguridad, los riesgos potenciales y la confianza (propia y en el entorno).",
+    fortaleza: "Lealtad, sentido de responsabilidad, capacidad de anticipar problemas.",
+    reto: "Confiar más en tus propios criterios y no quedarte atrapado en la duda o la preocupación."
+  },
+  7: {
+    titulo: "Eneatipo 7 – Entusiasta",
+    resumen: "Busca variedad, planes, ideas y experiencias estimulantes para evitar el aburrimiento y el malestar.",
+    fortaleza: "Optimismo, creatividad, energía para iniciar proyectos.",
+    reto: "Sostener el foco y permitir también las emociones incómodas sin huir hacia la dispersión."
+  },
+  8: {
+    titulo: "Eneatipo 8 – Desafiador",
+    resumen: "Tiende a tomar el mando, proteger lo importante y evitar la sensación de vulnerabilidad.",
+    fortaleza: "Fuerza, determinación, capacidad de proteger a otros.",
+    reto: "Regular la intensidad y mostrar vulnerabilidad sin vivirlo como debilidad."
+  },
+  9: {
+    titulo: "Eneatipo 9 – Pacificador",
+    resumen: "Busca paz, armonía y evitar conflictos, a veces postergando sus propias prioridades.",
+    fortaleza: "Capacidad de mediar, calma, visión integradora.",
+    reto: "Ponerte en el centro de tu vida, tomar decisiones y sostener el conflicto cuando hace falta."
+  }
+};
+
+const contenedor = document.getElementById("contenido");
+
+if (!tipo || !textos[tipo]) {
+  contenedor.innerHTML = "<p>No se ha recibido un tipo válido. Vuelve al test e inténtalo de nuevo.</p>";
+} else {
+  const data = textos[tipo];
+  contenedor.innerHTML = `
+    <div class="tipo">${data.titulo}</div>
+    <div class="bloque"><span class="tag">Resumen:</span> ${data.resumen}</div>
+    <div class="bloque"><span class="tag">Fortalezas típicas:</span> ${data.fortaleza}</div>
+    <div class="bloque"><span class="tag">Retos habituales:</span> ${data.reto}</div>
+    <div class="bloque">
+      Ten en cuenta que este resultado procede de un cuestionario breve y debe tomarse como una hipótesis de trabajo, no como un diagnóstico definitivo.
+    </div>
+  `;
+}
+</script>
+
+</body>
+</html>
